@@ -16,11 +16,6 @@ upload_drive:
 
 #### install rclone
 you can install rclone in [https://rclone.org/downloads/](https://rclone.org/downloads/)
-or you can install by run
-```
-pip3 install wget
-python3 install_rclone.py
-```
 
 #### Google Drvie
 **note**: If you don't have access to the Google Drive console, then you should set the proxy before calling any rclone commands
