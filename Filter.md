@@ -1,5 +1,3 @@
-# Filter
-
 > author: tangyoha@outlook.com
 > last edit: `2023/2/12`
 
