@@ -22,7 +22,7 @@ You can use filters to filter messages you don't want to download very easily
 
 | type | operator |
 | -- | -- |
-| date_time_str | `!=` `==`|
+| date_time_str | `>` `<` `>=` `<=` `!=` `==`|
 | str | `!=` `==` |
 | int | `>` `<` `>=` `<=` `!=` `==` |
 
